@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body{
+            font-family: sans-serif;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav{
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            background-color: #333;
+            color: white;
+            padding: 30px;
+            align-items: baseline;
+         }
+         .nav ul{
+            display: flex; 
+            gap: 30px;
+         }
+         .nav a:hover{
+            background-color: #ddd;
+            color: black;
+            box-shadow: 5px 5px 15px greenyellow;
+         }
+         .nav li{
+            display: flex;
+         }
+         .nav a{
+            text-decoration: none;
+            position: relative;
+            right: 50px;
+            color: white;
+         }
+         body{
+            background-color: rgb(90, 75, 65);
+         }
+         .image img{
+            width: 300px;
+            height: 400px;
+            position: relative;
+            left: 1200px;
+            top: 150px;  
+         }
+         .document{
+            position: relative;
+            bottom: 350px;
+            color: white;
+            left: 40px;
+         }
+         .document h1{
+            text-shadow: 2px 2px 5px rgb(243, 230, 225);
+            background-color: gray;
+            width: fit-content;
+            color: blue;
+         }
+         .imgs{
+            position: relative;
+            display: flex;
+            gap: 20px;
+            top: 400px;
+            left: 20px;
+         }
+         .fb, img{
+            width: 50px;
+            position: relative;
+            border-radius: 8px;
+         }
+         .fb:hover{
+            box-shadow: 8px 8px 20px #ddd;
+         }
+         .ig:hover{
+            box-shadow: 8px 8px 20px #ddd;
+         }
+         .what:hover{
+             box-shadow: 8px 8px 20px #ddd;
+         }
+    </style>
+</head>
+<body>
+    <div class="all">
+        <div class="nav">
+            <h1>Portfolio</h1>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </div>
+        <div class="image">
+            <img src="./traditional dress.png" alt="image">
+        </div>
+        <div class="document">
+            <h1>Hello!! Welcome to my portfolio project</h1>
+            <br>
+            <br>
+            <h2>My name is Amar Khundongbam,</h2>
+            <h2>I'm from Heirok Part-3 Tourangbam Leikai</h2>
+            <div class="imgs">
+                <div class="fb"><a target="_blank" href="https://www.facebook.com/share/1FFvEYTFtx/"><img src="./facebook.jpeg" alt="fb"></div></a>
+                <div class="ig"><a target="_blank" href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=ny9dxrr"><img src="./instagram.jpeg" alt="ig"></div></a>
+                <div class="what"><a target="_blank" href="https://whatsapp.com/dl/"><img src="./whatspp.jpeg" alt="what"></div></a>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
